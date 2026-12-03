@@ -1,14 +1,20 @@
 # Endless Labyrinth
 
-Endless Labyrinth is an audio game for Windows, made to be played by ear, by blind and sighted players alike. Everything you need to know is in what you hear: where the exit is, where an enemy is coming from, how close a time credit is, and how much time is left. Play with headphones: left and right, near and far, and even what is behind you are all told by sound.
+Endless Labyrinth is an audio game for Windows, made to be played by ear, by blind and sighted players alike. Everything you need to know is in what you hear: where the exit is, where an enemy is coming from, how close a time credit is, and how much time is left. Play with headphones: the game is heard in true 3D sound, so left and right, near and far, and even what is behind you are all told by sound. In the walking modes you turn where you stand and walk the way you face. During a run the game speaks with a voice of its own, Bella.
 
 ## What's in the game
 
+- **Story Mode:** first on the menu: Bella walks you through how the game works, in twenty-six chapters. Start here.
 - **Standard Mode:** find the way out of labyrinth after labyrinth before the clock runs out.
-- **Battle Mode:** hold off wave after wave of enemies in an open arena.
-- **Driving Mode:** drive an open road by ear, dodging and shooting oncoming cars.
+- **Battle Mode:** hold off wave after wave of enemies in an open arena. Inside it, **Toy Memory:** remember the enemy sound a toy plays, then shoot that enemy.
+- **Driving Mode:** drive an open road by ear, dodging and shooting oncoming cars. Inside it, **Volcanic Caves:** drive down through open caves to the hole, past bombs ticking like clocks, as the lava rises.
 - **Tower Mode:** climb a tower floor by floor against a rival.
 - **Island Mode:** fight across a chain of islands joined by the seabed.
+- **Find the Voice:** find a calling voice by ear while a blind creature listens for your steps on broken glass.
+- **The Abyss:** an endless abyss floored with broken glass, where blind creatures hunt you while you move. Inside it, **The Edge:** cross the abyss on a ledge one step wide.
+- **Water Park:** win a token at every attraction of a water park before closing time.
+- **The Museum:** free a character's soul by finding every memory in their museum.
+- **Ultimate Mode:** survive in one huge world that regenerates at random, without warning.
 - **Chaos Mode:** every kind of level, mixed together.
 - **Events:** special challenges that are only open for a while, with their own Event High Scores.
 
@@ -16,7 +22,7 @@ Press H at any time for help, which explains every mode, every key and every sou
 
 ## Play on a phone, tablet, Chromebook or Mac
 
-Endless Labyrinth also plays in a web browser, with nothing to install: every mode of this game and the same events, on an iPhone, an iPad, an Android phone or tablet, a Chromebook, a Mac, a Linux computer or a Windows computer. The web version also has modes of its own: **Ultimate Mode**, a survival mode in one huge, regenerating world; **Find the Voice**, where you find a calling voice by ear while a blind creature listens for your steps on broken glass; and **The Abyss**. It is heard in binaural 3D sound and turns with you in the walking modes. The two versions are developed side by side, and compatibility between them, the events included, is maintained to the highest extent that both can allow. Play it at **[the game's website](https://devhinderman2026.github.io/endless-labyrinth-web-version/)**. On a phone or tablet it is played with touch gestures; on a computer, with the keyboard. Its scores are kept separately from the Windows version's.
+Endless Labyrinth also plays in a web browser, with nothing to install: every mode of this game and the same events, on an iPhone, an iPad, an Android phone or tablet, a Chromebook, a Mac, a Linux computer or a Windows computer. Since version 4.0.0 this Windows game is completely up to date with the website: the same modes, the same rules and the same sounds. The two versions are developed side by side, and compatibility between them, the events included, is maintained to the highest extent that both can allow. Play it at **[the game's website](https://devhinderman2026.github.io/endless-labyrinth-web-version/)**. On a phone or tablet it is played with touch gestures; on a computer, with the keyboard. Its scores are kept separately from the Windows version's.
 
 **Credits and version history:** see the [Credits and Version History](Credits%20and%20Version%20History) folder: [CHANGELOG.md](Credits%20and%20Version%20History/CHANGELOG.md) lists what each version of the game brought, and [CREDITS.md](Credits%20and%20Version%20History/CREDITS.md) credits every recorded sound.
 

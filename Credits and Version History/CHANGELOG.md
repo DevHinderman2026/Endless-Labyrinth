@@ -4,6 +4,139 @@ The version history of Endless Labyrinth for Windows. From version 2.0.0 the gam
 
 Events are not listed here: new events reach your game through this repository, without a new version.
 
+## 4.0.0 (3 December 2026)
+
+The Windows game catches up with the website, version 8.2.30, mode for mode, number for number and word for word, and is now completely up to date with it: eight modes that were the website's alone, the game's voice Bella during play, true 3D sound for headphones, turning in the walking modes, a new mode, Find the Voice, thirteen kinds of Chaos level, the older modes rebalanced as on the website, new things for events, and many fixes. Version 3.1.0 was never released: everything it was to bring is part of 4.0.0, and is listed here. Every event made before 4.0.0 plays as it always did.
+
+### Changed: the high scores start fresh
+
+- **Every mode's high score board starts again from zero with 4.0.0,** once, because the modes now play by new rules and older scores were made under easier ones, as the website's boards did. The game tells you so once on the main menu. Your Event High Scores and your settings are kept.
+
+### New: eight modes from the website
+
+- **Story Mode,** first on the main menu: a guided tour of the whole game in twenty-six chapters, narrated by Bella, a chapter for every mode in the order of the menu. A new player is pointed to it by the welcome until it has been walked through.
+- **Toy Memory,** inside Battle Mode: a floor of toy boxes to find and remember.
+- **Volcanic Caves,** inside Driving Mode: drive through open caves to the hole, past clock bombs, as the lava of Escape the Cave rises.
+- **The Abyss,** and **The Edge** inside it: a glass floor in the dark, glass cases, lightning and prowling creatures; and a path of stones along the edge, with a fall into the abyss below.
+- **Water Park:** attractions against the clock, the pools, the duck stand and its tokens.
+- **The Museum:** free a character's soul from its glass case, past the pools and the fireworks.
+- **Ultimate Mode:** a world of areas, battle, tower, labyrinth, islands and safe zones, with characters who live in the safe zones, each with a recorded voice of their own, a compass, and a new world every time.
+- Battle Mode, Driving Mode and The Abyss now open a short menu of the modes inside them. The high score boards are in the website's order, fifteen in all.
+
+### New: Bella, the game's voice during play
+
+- During a run the game speaks with Bella, a natural American voice made by Kokoro, an open speech model, recorded for the game: every line she says comes with the game's sounds, the same recordings as the website's, so there is nothing to download. A line the game puts together, such as a score or a time, is said by joining the recordings of its words. Only words typed into an event made after this version have no recording; the Windows voice says those. The menus, the help, Game Over and the final score keep the Windows voice.
+- The guide in Find the Voice and the characters of Ultimate Mode and The Museum have recorded voices of their own.
+
+### New: true 3D sound for headphones
+
+- Every sound that has a place is now heard in 3D, worked out for an average head: the same medium head model as Escape the Cave, 17.5 centimetres across, calculated, with no recording of anyone's ears. A sound from one side reaches your far ear a fraction of a millisecond later and duller, and a sound behind you is duller in both ears.
+- Looping sounds, such as beacons and enemies, and the voices you find by ear carry the same difference in time between the ears as short sounds do, so a sound is centred only when it is straight ahead of you, as on the website.
+- It is always on. **Headphones are needed**: speakers mix left and right together, and the game cannot be played without them.
+- Every sound that has a place is played from one exact point: a recording made in stereo is made into a single point in memory when the game loads it. The sound files themselves are unchanged.
+- Speech, the background drones and shores, your own footsteps and the menus are not placed.
+
+### New: the walking modes turn with you
+
+- **Which modes:** Standard, Battle, Tower, Island, Find the Voice, The Abyss, Water Park, The Museum, Ultimate Mode and the walking levels of Chaos. You turn where you stand, the whole world turns round you, the backgrounds included, and you walk the way you face.
+- **Left and Right turn you:** a press is a quick turn of 30 degrees, so three presses are a quarter turn and six turn you right round; hold one to keep turning, slowly at first and then faster, and let go to stop exactly there.
+- **Up walks the way you face**, and held down it runs. **Down takes one step straight back**, and held down it walks backwards.
+- **Ticks:** as you turn, a soft tick marks east, south and west, a higher tick marks north, and a quick turn that lands between two of them gives a softer click.
+- **Walls and edges:** walked straight into, a wall or the edge of the room stops you with its sound. Met at a slant, you slide along it in silence.
+- **Aiming:** in Battle, on a tower floor and on an island, a shot or a throw takes what is centred straight ahead of you or directly behind you. Enemies in Battle and on islands now come from any side.
+- **The report:** Enter's report ends with the way you are facing, such as Facing north-east.
+- **Which do not turn:** Driving, the roads in Chaos, the events and an elevator ride. There the four arrows work exactly as they always have, with north ahead.
+- **If you played before 4.0.0:** in the modes that turn, Left and Right no longer step you west and east, and there is no sidestep any more. To step to the side, turn a quarter, three presses of Left or Right, then press Up. The help has a topic on this: General Turning, If You Played Before 4.0.0.
+
+### New: Find the Voice
+
+- **A new mode** on the main menu. A woman's voice, the guide, calls to you from somewhere in a dark room. Turn until her voice is centred, walk to her, and when you are within two steps of her a chime sounds; after half a second of quiet she calls again from somewhere new. Five finds complete a level, and on each level she stands farther away.
+- **A creature that listens.** A blind creature shares the room and hunts by sound. Step on broken glass and it charges. If it catches you, you lose a life. Three lives and no clock; your score is the number of levels you complete, on a board of its own.
+- With Speech turned off for Braille, a soft shimmering sound plays where the guide stands in place of her voice.
+
+### New: Chaos Mode, thirteen kinds of level
+
+- **Every new mode comes to Chaos:** besides labyrinths, battles, roads, tower floors, islands and Find the Voice, a Chaos run now brings levels of The Abyss, The Edge, Volcanic Caves, Toy Memory, the Water Park, The Museum, and, more rarely, a world of Ultimate Mode.
+- **One health bar for the whole run,** starting at 100. Every finished level gives 10 more, up to 150. An enemy reaching you in a battle or on an island costs 25; an island's guardian's hit costs 40, and it falls back to its post after each hit; out of air on the seabed you lose 10 a second; a crash on a road costs 20 health and its 30 seconds; a fall from the Edge costs 35 health and drops you into the abyss below; a bomb in a volcanic cave costs 20 health and 15 seconds; a fall into a museum's bottomless pool costs 50. A tower's potion brings you back to 100 if you are below it. Every Chaos report states your health, and ends with the clock.
+- **Time credits** are worth 20, 30 or 40 seconds. A credit or cartridge already out stays when the exit appears.
+- **A rare treasure chest:** now and then, when a level's exit opens, a chest lies a couple of steps from the exit, on your way to it, heard by its sparkling chime.
+
+### Changed: the modes, now as on the website
+
+- **Standard and Chaos's labyrinths** are laid out in a new way, as on the website, and are no longer a few steps long; the exit is farther the higher you go.
+- **Tower Mode:** every floor has a clock of its own, said as the floor begins; the rival races for an item at half your walking speed on every floor of every tower, your head start is never under one second, and each item you take makes its throws come a little more often, up to five times. Chaos's tower floors have the same rival and run on the chaos clock.
+- **Battle:** enemies come in turns, never all at once, and during a wave the clock waits whenever nothing is after you. Credits and breaks as on the website.
+- **Island:** a seabed holds the ammo its island needs and a spare, so shots no longer pile up. Every dive has an air vent.
+- **Loudness:** Battle and Driving, and Chaos's battles and roads, are 3 decibels quieter, as on the website; the voice is never turned down. The arena crowd is quieter too.
+
+### New: the arena crowd in Battle Mode and Chaos's battles
+
+- Every battle has an arena crowd: its murmur under the drums, and a roar a moment after the explosion when you shoot an enemy down. When a wave begins, with the war horn, the crowd goes wild for a few seconds.
+- The cartridge and credit beacons are held to full loudness up close in the battles, so you hear them over the crowd.
+
+### Changed: menus and questions in the website's words
+
+- The welcome, the small menus, pause and resume, the Help menu and the High Scores menu use the website's words for a keyboard.
+- The question before you quit a run, and before a reset, is answered with the up and down arrows and Enter, as on the website.
+- The help is in the website's order and words, with keys in place of the website's gestures.
+
+### Changed: the sound
+
+- **The echo rings out when you pause:** a beacon's echo dies away instead of stopping dead.
+- **Chimes are heard from one point:** a chime, a bell, a ding, a gong or a toll, wherever it plays.
+- **Every background turns with you,** including the four recorded with both sides the same.
+- **The enemies sound as they do on the website:** their sounds are now the website's own recordings, the same in every run. Some of them used to change each time the game started.
+- **The sound of breaking glass** in an event now sounds like glass breaking (Broken Glass Impact by Universfield).
+
+### New: running
+
+- **Hold Up to run** the way you face, and **hold Down to walk back**, in every walking mode, Chaos and the events. Letting go stops you, and so does a wall, the edge of the room, a new level and pausing. A quick press is still one step. While you run you can press other keys and the run carries on; hold Left or Right as well and the run curves. A Braille notetaker's held key still counts as one press.
+
+### New: in events
+
+- **Smash and grab with an exit.** An event can have an exit that you hear from the start, but that stays locked, and quieter, until every glass case in the room is smashed. Walk out through it to the next room, with a new number of cases.
+- **Chasers of their own.** The creatures a smashed case brings can have their own sound, such as a ghost, and their own cost when they reach you. One that reaches you then vanishes.
+- **Rewards that vary.** A glass case or a treasure chest can give some rewards more often than others, such as shots from most cases and extra time from a few, and a different amount each time, such as 15 to 45 seconds.
+- **Swimming.** An event can now be deep water that you swim through: every step is a swimming stroke, as quiet as shallow water. Sonar Dive, Whale Song and The Sonar Maze swim.
+- Events that use any of these play in 4.0.0 and later.
+
+### Changed: events
+
+- **Pumpkin Hunt, Second Addition:** about half of the pumpkins are locked in glass cases and the rest lie on the floor; a smashed case brings three ghosts and holds shots for the laser, and a ghost's touch now costs ten seconds instead of ending the run.
+- **Turkey Hunt and The Angry Papa** are corrected: their descriptions read properly, a turkey no longer adds time, and Papa's cookies appear nearer to you.
+- **Dungeon Keys** plays the door unlocking when you take a key.
+- **Call of Fate:** "Ring three times" and the like are now said just before the climb up to the next level ends, and the level begins right then, instead of as the climb begins.
+- **Count the Chimes:** after a miscount, the next count waits until you have heard what the number was, so its chimes no longer ring over the voice.
+- **Medals** are set afresh for The Expedition, Trapped in Darkness, Frozen Memories, Flooded Cellar, Wolf Woods and Lure, and The Expedition, Trapped in Darkness and Frozen Memories now give a bonus for finishing.
+- **Christmas Presents** runs through New Year's Day.
+- A Lure event never gives you the laser.
+- An event that has one of the newer settings but does not use it is no longer kept from versions 3.0.0 and 3.0.1.
+
+### Changed: the climb up the stairs
+
+- When you climb to the next floor, level, room or round, the next one begins once the climb has finished, and half a second more. In Chaos, the climb is heard every time you take the stairs.
+
+### Fixed
+
+- **Quitting a mode no longer closes the game.** Pressing Escape and then Y to leave Standard, Battle, Driving, Tower, Island or Chaos closed the game with an error if you had not played an event since starting it. This was also in 3.0.0 and 3.0.1.
+- **The laser can always hit.** In an event that gives you the laser, every creature and every chaser can now be shot. Some could not, such as the ghosts of the first Pumpkin Hunt, Second Addition.
+- **Smash and grab with items on the floor.** An event can now lock only some of its items in glass cases; the rest lie on the floor, and you take them by stepping onto them.
+- **Events in stages.** A stage after the first now lays out its own items. When two stages each had a set number of items, the second could have none, and the run could not go on.
+- **Dance steps.** Holding an arrow a moment too long no longer gives a second answer that costs a life.
+- **Minefield and Mirror twin can always be finished.** The safe way through a minefield now ends just below the goal, so a step forward reaches it, and the twin in Mirror twin can now reach every calling spot.
+- **The end of a run names what you brought down.** It counts each kind of creature under its own name and points, such as 6 ghosts, and names the creature that caught you.
+- **The wait after a climb is quiet.** Nothing in the next room is heard, moves or can hurt you until it begins.
+- **The clock is announced correctly** after a trap or a thrown stone takes seconds off it.
+- **Enter says your lives** whenever you can lose one, a trap included, and your shots in the events where Space fires the laser. It says 1 second, not 1 seconds.
+- **Nothing is walled in.** When a new level brings new walls, anything lying where a wall now stands is moved somewhere you can reach.
+- **Chaos.** A tower floor's background keeps playing through the climb, as in Tower Mode.
+- **Sounds that would not sit in the middle.** Some event recordings drift from one side to the other by themselves, such as the fairy dust in Trapped in Darkness. Every sound that has a place is now played from one point.
+- **Lives missing from the report.** In an event whose creatures all come from smashed glass cases, such as The Jewel Heist, Enter now says your lives whenever a creature's touch can cost one.
+
+### If you have 2.0.0 or newer
+
+- Choose **Check for Updates** on the main menu.
+
 ## 3.0.1 (November 2026)
 
 Fixes for the new kinds of event. Only events change: Standard, Battle, Tower, Island, Driving and Chaos are exactly as they were.
