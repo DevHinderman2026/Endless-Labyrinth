@@ -1,8 +1,10 @@
 # Changelog
 
-The version history of Endless Labyrinth for Windows. From version 2.0.0 the game updates itself when you ask it to: choose **Check for Updates** on the main menu, and your high scores, Event High Scores and settings are kept. If you have 1.0.1 or older, download **Endless Labyrinth.zip** from the [Releases page](https://github.com/DevHinderman2026/Endless-Labyrinth/releases/latest) once more, and copy your `players` folder from your old copy of the game into the new one, so your scores and settings come with you; every update after that is one key press.
+**18 December 2026: the Windows version is retired. Version 4.0.0 is the final version and will receive no more updates or fixes.** You can keep playing it, and it can still be downloaded from the [Releases page](https://github.com/DevHinderman2026/Endless-Labyrinth/releases/latest). The game continues on [its website](https://devhinderman2026.github.io/endless-labyrinth-web-version/), which has every mode and all new updates, and plays on Windows computers in your browser. What each version of the website brought is in its [Update History](https://devhinderman2026.github.io/endless-labyrinth-web-version/history.html).
 
-Events are not listed here: new events reach your game through this repository, without a new version.
+The version history of Endless Labyrinth for Windows. From version 2.0.0 an older copy of the game updates itself when you ask it to: choose **Check for Updates** on the main menu, and your high scores, Event High Scores and settings are kept. If you have 1.0.1 or older, download **Endless Labyrinth.zip** from the [Releases page](https://github.com/DevHinderman2026/Endless-Labyrinth/releases/latest) once more, and copy your `players` folder from your old copy of the game into the new one, so your scores and settings come with you.
+
+Events are not listed here: new events reach your game through this repository, without a new version. An event that uses newer features than version 4.0.0 has is listed in the Events menu as on the website only.
 
 ## 4.0.0 (3 December 2026)
 

@@ -1,8 +1,20 @@
 # Endless Labyrinth
 
-Endless Labyrinth is an audio game for Windows, made to be played by ear, by blind and sighted players alike. Everything you need to know is in what you hear: where the exit is, where an enemy is coming from, how close a time credit is, and how much time is left. Play with headphones: the game is heard in true 3D sound, so left and right, near and far, and even what is behind you are all told by sound. In the walking modes you turn where you stand and walk the way you face. During a run the game speaks with a voice of its own, Bella.
+## The Windows version is retired
 
-## What's in the game
+**The Windows version of Endless Labyrinth was retired on 18 December 2026. Version 4.0.0 is the final version and will receive no more updates or fixes.**
+
+- **You can keep playing it.** It can still be downloaded from the [latest release](https://github.com/DevHinderman2026/Endless-Labyrinth/releases/latest), and it plays offline.
+- **The website is recommended.** Play at **[the game's website](https://devhinderman2026.github.io/endless-labyrinth-web-version/)**. It has every mode and all new updates, and it plays on Windows computers in your browser, with nothing to install, and with a Braille display through NVDA or JAWS.
+- **Events:** events that work on version 4.0.0 can still be played in it. An event that uses newer features is listed in its Events menu as on the website only, so new events may need the website.
+
+## About the game
+
+Endless Labyrinth is an audio game, made to be played by ear, by blind and sighted players alike. Everything you need to know is in what you hear: where the exit is, where an enemy is coming from, how close a time credit is, and how much time is left. Play with headphones: the game is heard in true 3D sound, so left and right, near and far, and even what is behind you are all told by sound. In the walking modes you turn where you stand and walk the way you face. During a run the game speaks with a voice of its own, Bella.
+
+## What's in the Windows version
+
+Version 4.0.0 has every mode the website had up to web version 8.2.30. Newer modes are on the website only.
 
 - **Story Mode:** first on the menu: Bella walks you through how the game works, in twenty-six chapters. Start here.
 - **Standard Mode:** find the way out of labyrinth after labyrinth before the clock runs out.
@@ -20,26 +32,30 @@ Endless Labyrinth is an audio game for Windows, made to be played by ear, by bli
 
 Press H at any time for help, which explains every mode, every key and every sound, with demos you can listen to.
 
-## Play on a phone, tablet, Chromebook or Mac
+## Play on the website, on any device
 
-Endless Labyrinth also plays in a web browser, with nothing to install: every mode of this game and the same events, on an iPhone, an iPad, an Android phone or tablet, a Chromebook, a Mac, a Linux computer or a Windows computer. Since version 4.0.0 this Windows game is completely up to date with the website: the same modes, the same rules and the same sounds. The two versions are developed side by side, and compatibility between them, the events included, is maintained to the highest extent that both can allow. Play it at **[the game's website](https://devhinderman2026.github.io/endless-labyrinth-web-version/)**. On a phone or tablet it is played with touch gestures; on a computer, with the keyboard. Its scores are kept separately from the Windows version's.
+Endless Labyrinth plays in a web browser, with nothing to install: every mode and every event, on an iPhone, an iPad, an Android phone or tablet, a Chromebook, a Mac, a Linux computer or a Windows computer. The website is where the game continues: all new modes, updates and fixes are there. Play it at **[the game's website](https://devhinderman2026.github.io/endless-labyrinth-web-version/)**. On a phone or tablet it is played with touch gestures; on a computer, with the keyboard. Its scores are kept separately from the Windows version's.
 
 **Credits and version history:** see the [Credits and Version History](Credits%20and%20Version%20History) folder: [CHANGELOG.md](Credits%20and%20Version%20History/CHANGELOG.md) lists what each version of the game brought, and [CREDITS.md](Credits%20and%20Version%20History/CREDITS.md) credits every recorded sound.
 
-The game speaks through its own speech, and works with screen readers. With a Braille notetaker such as the BrailleNote Evolve, or a Braille display and NVDA, it shows everything in Braille too.
+The Windows version speaks through its own speech, and works with screen readers. With a Braille notetaker such as the BrailleNote Evolve, or a Braille display and NVDA, it shows everything in Braille too.
 
 ## Download and play
+
+The Windows version is retired, and the website is recommended. Version 4.0.0 can still be downloaded:
 
 1. Open the [latest release](https://github.com/DevHinderman2026/Endless-Labyrinth/releases/latest).
 2. Download **Endless Labyrinth.zip**. It holds everything: the game and all of its sounds.
 3. Unzip it anywhere you like, for example your Documents folder.
 4. Open the **Endless Labyrinth** folder and run **Endless Labyrinth.exe**.
 
-Nothing needs to be installed. The game runs on Windows.
+Nothing needs to be installed. This version runs on Windows.
 
 ## Updating
 
-From version 2.0.0 the game updates itself, but only when you ask: choose **Check for Updates** on the main menu. The game says the newest version number and what is new, then asks you to press Y to update or N to stay. Press Y and it downloads the new version, says how far it has got, closes, installs the update over itself and starts again on its own. Your `players` folder, with every score and setting, is kept. Nothing is downloaded without your Y, and there are no automatic updates. When the game starts with an internet connection and a newer version is out, the main menu tells you once.
+Version 4.0.0 is the final version, so there is nothing newer to update to. If you have an older version, you can still update it to 4.0.0.
+
+From version 2.0.0 the game updates itself, but only when you ask: choose **Check for Updates** on the main menu. The game says the newest version number and what is new, then asks you to press Y to update or N to stay. Press Y and it downloads version 4.0.0, says how far it has got, closes, installs the update over itself and starts again on its own. Your `players` folder, with every score and setting, is kept. Nothing is downloaded without your Y, and there are no automatic updates.
 
 If you have version 1.0.1 or older, which has no Check for Updates, download the zip from the [latest release](https://github.com/DevHinderman2026/Endless-Labyrinth/releases/latest) once more, unzip it, and copy your `players` folder from the old copy into the new one.
 
@@ -47,9 +63,9 @@ If you have version 1.0.1 or older, which has no Check for Updates, download the
 
 The game plays offline. When it starts with an internet connection, it also:
 
-- checks this repository for events, so new events appear in your Events menu without a new download;
+- checks this repository for events, so new events appear in your Events menu without a new download; an event that needs the website is listed as on the website only;
 - checks its sounds, and puts back any that are missing or damaged from the game's latest release, so a sounds folder you delete by accident comes back by itself;
-- checks for a newer version of the game, and tells you if there is one. It downloads an update only when you choose Check for Updates and press Y.
+- checks for a newer version of the game. Version 4.0.0 is the final version, so it finds none; an older version tells you about 4.0.0, and downloads it only when you choose Check for Updates and press Y.
 
 ## Your saves
 
@@ -64,8 +80,8 @@ Endless Labyrinth is designed and directed by Russell Hinderman (DevHinderman202
 - `Credits and Version History`: the game's changelog, and a copy of the credits for every recorded sound. The sounds themselves come only inside the game download.
 - `Dev Builds/sounds/CREDITS.md`: the original credits, which the game's own files are kept with.
 - `Dev Builds/event_key.pub`: the public half of the developer's event key, which the game uses to check that an event is genuine.
-- `events`: the event files the game reads. Every event is signed, and the game plays only events signed by the developer.
+- `events`: the event files that the website and the Windows version read. Every event is signed, and the game plays only events signed by the developer.
 - `LICENSE.md`: how the game may be used, in short. All rights reserved; the sounds are used under Pixabay's license.
 - `TERMS.md` and `PRIVACY.md`: the full Terms of Use and Privacy Policy, which cover both the Windows version and the web version. They are copies of the pages on [the game's website](https://devhinderman2026.github.io/endless-labyrinth-web-version/terms.html), which has the current version.
 
-The game itself is downloaded from [Releases](https://github.com/DevHinderman2026/Endless-Labyrinth/releases); this repository is where its events come from.
+The Windows version itself is downloaded from [Releases](https://github.com/DevHinderman2026/Endless-Labyrinth/releases). This repository is where the events come from, for the website and for version 4.0.0.
