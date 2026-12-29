@@ -1,8 +1,8 @@
 # Endless Labyrinth
 
-## The Windows version is retired
+## The Windows version is retired for now
 
-**The Windows version of Endless Labyrinth was retired on 18 December 2026. Version 4.0.0 is the final version and will receive no more updates or fixes.**
+**The Windows version of Endless Labyrinth was retired on 18 December 2026, and is retired for now. Version 4.0.0 is the latest version, and an update may come in the future.**
 
 - **You can keep playing it.** It can still be downloaded from the [latest release](https://github.com/DevHinderman2026/Endless-Labyrinth/releases/latest), and it plays offline.
 - **The website is recommended.** Play at **[the game's website](https://devhinderman2026.github.io/endless-labyrinth-web-version/)**. It has every mode and all new updates, and it plays on Windows computers in your browser, with nothing to install, and with a Braille display through NVDA or JAWS.
@@ -42,7 +42,7 @@ The Windows version speaks through its own speech, and works with screen readers
 
 ## Download and play
 
-The Windows version is retired, and the website is recommended. Version 4.0.0 can still be downloaded:
+The Windows version is retired for now, and the website is recommended. Version 4.0.0 can still be downloaded:
 
 1. Open the [latest release](https://github.com/DevHinderman2026/Endless-Labyrinth/releases/latest).
 2. Download **Endless Labyrinth.zip**. It holds everything: the game and all of its sounds.
@@ -53,7 +53,7 @@ Nothing needs to be installed. This version runs on Windows.
 
 ## Updating
 
-Version 4.0.0 is the final version, so there is nothing newer to update to. If you have an older version, you can still update it to 4.0.0.
+Version 4.0.0 is the latest version, so at present there is nothing newer to update to. If you have an older version, you can still update it to 4.0.0.
 
 From version 2.0.0 the game updates itself, but only when you ask: choose **Check for Updates** on the main menu. The game says the newest version number and what is new, then asks you to press Y to update or N to stay. Press Y and it downloads version 4.0.0, says how far it has got, closes, installs the update over itself and starts again on its own. Your `players` folder, with every score and setting, is kept. Nothing is downloaded without your Y, and there are no automatic updates.
 
@@ -65,7 +65,7 @@ The game plays offline. When it starts with an internet connection, it also:
 
 - checks this repository for events, so new events appear in your Events menu without a new download; an event that needs the website is listed as on the website only;
 - checks its sounds, and puts back any that are missing or damaged from the game's latest release, so a sounds folder you delete by accident comes back by itself;
-- checks for a newer version of the game. Version 4.0.0 is the final version, so it finds none; an older version tells you about 4.0.0, and downloads it only when you choose Check for Updates and press Y.
+- checks for a newer version of the game. Version 4.0.0 is the latest version, so at present it finds none; an older version tells you about 4.0.0, and downloads it only when you choose Check for Updates and press Y.
 
 ## Your saves
 
